@@ -1,24 +1,27 @@
-# Logs
-logs
+# Dependencies
+node_modules/
+
+# Next.js / Vercel
+.next/
+.vercel/
+out/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+.env*
+!.env.example
+
+# Logs, caches & build artifacts
 *.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
+*.tsbuildinfo
+coverage/
+tmp/
 
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# OS & editor files
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
